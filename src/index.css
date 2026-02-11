@@ -1,7 +1,9 @@
 @import "tailwindcss";
 
+/* Yeh line v4 mein dark mode enable karti hai */
+@variant dark (&:where(.dark, .dark *));
 
-@theme {
-  /* Version 4 mein dark mode class based karne ke liye ye zaroori hai */
-  --variant-dark: .dark &;
+/* Background smooth change karne ke liye */
+body {
+  @apply transition-colors duration-500;
 }

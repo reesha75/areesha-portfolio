@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react'; // <--- Yeh line miss hai
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Home from './pages/Home';
@@ -8,10 +8,8 @@ import Projects from './pages/Projects';
 import Contact from './pages/Contact';
 
 function App() {
-  // Shuru mein dark mode on rakha hai
   const [darkMode, setDarkMode] = useState(true);
 
-  // Jab bhi darkMode state change hogi, HTML class update hogi
   useEffect(() => {
     if (darkMode) {
       document.documentElement.classList.add('dark');
@@ -22,10 +20,7 @@ function App() {
 
   return (
     <Router>
-      {/* Yeh div pure project ka background handle karegi */}
-      <div className="min-h-screen bg-white dark:bg-[#1c2d6e] text-black dark:text-white">
-        
-        {/* Navbar ko state aur function dono bhej rahe hain */}
+      <div className="min-h-screen bg-white dark:bg-[#1c2d6e] text-black dark:text-white transition-colors duration-500">
         <Navbar darkMode={darkMode} setDarkMode={setDarkMode} />
         
         <Routes>
@@ -35,10 +30,6 @@ function App() {
           <Route path="/projects" element={<Projects />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>
-        <About/>
-        <Skills/>
-        <Projects/>
-        <Contact/>
       </div>
     </Router>
   );

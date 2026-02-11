@@ -37,25 +37,26 @@ const Skills = () => {
         {skillList.map((skill, index) => (
           <div 
             key={index}
-            className="group bg-gray-50 dark:bg-[#16171d] border border-gray-200 dark:border-white/5 p-6 rounded-3xl flex flex-col items-center shadow-lg transition-all duration-300 relative hover:border-orange-500/50 hover:-translate-y-2"
+            /* Light mode mein bg-gray-100 aur dark mein #16171d */
+            className="group bg-gray-100 dark:bg-[#16171d] border border-gray-200 dark:border-white/5 p-6 rounded-3xl flex flex-col items-center shadow-md dark:shadow-2xl transition-all duration-300 relative hover:border-orange-500/50 hover:-translate-y-2"
           >
             {/* Icon */}
             <div className="text-5xl mb-4 group-hover:scale-110 transition-transform duration-300">
                 {skill.icon}
             </div>
             
-            {/* Name */}
+            {/* Name - text color auto handle ho jayega parent div se */}
             <h3 className="text-sm font-bold text-center mb-4">{skill.name}</h3>
             
-            {/* Percentage Badge - Hover par show hoga */}
+            {/* Percentage Badge */}
             <div className="absolute top-4 right-4 opacity-0 group-hover:opacity-100 scale-50 group-hover:scale-100 transition-all duration-300">
               <span className="text-[10px] bg-orange-500 text-white px-2 py-1 rounded-md font-bold shadow-lg">
                 {skill.level}
               </span>
             </div>
 
-            {/* Progress Bar - Hamesha Nazar Aayegi */}
-            <div className="w-full bg-gray-200 dark:bg-gray-800 h-1.5 rounded-full overflow-hidden mt-auto">
+            {/* Progress Bar Container */}
+            <div className="w-full bg-gray-300 dark:bg-gray-800 h-1.5 rounded-full overflow-hidden mt-auto">
               <div 
                 className="bg-orange-500 h-full rounded-full transition-all duration-700" 
                 style={{ width: skill.level }}

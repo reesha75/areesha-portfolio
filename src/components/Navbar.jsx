@@ -42,11 +42,14 @@ const Navbar = ({ darkMode, setDarkMode }) => {
           
           {/* Theme Toggle Button */}
           <button 
-            onClick={() => setDarkMode(!darkMode)}
-            className="p-2 rounded-full bg-gray-200 dark:bg-gray-700 text-yellow-600 dark:text-yellow-400 hover:bg-gray-300 dark:hover:bg-gray-600 transition-all shadow-inner cursor-pointer"
-          >
-            {darkMode ? <HiSun size={18} /> : <HiMoon size={18} />}
-          </button>
+         onClick={() => {
+        console.log("Toggle clicked!"); // Check karne ke liye console check karein
+         setDarkMode(!darkMode);
+  }}
+  className="relative z-50 p-2 rounded-full bg-gray-200 dark:bg-gray-700 text-yellow-600 dark:text-yellow-400 cursor-pointer active:scale-90 transition-all"
+>
+  {darkMode ? <HiSun size={18} /> : <HiMoon size={18} />}
+</button>
 
           {/* Hire Me Button (Redirects to Contact) */}
           <Link 
