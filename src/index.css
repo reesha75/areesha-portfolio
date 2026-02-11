@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+
+@theme {
+  /* Version 4 mein dark mode class based karne ke liye ye zaroori hai */
+  --variant-dark: .dark &;
+}
