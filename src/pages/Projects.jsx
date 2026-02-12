@@ -4,11 +4,11 @@ import { HiExternalLink, HiCode } from 'react-icons/hi';
 const Projects = () => {
   const projects = [
     {
-      title: "E-Commerce App",
-      description: "A modern shopping experience with React and Tailwind CSS.",
-      tags: ["React", "Node.js", "MongoDB"],
-      link: "#",
-      github: "#",
+      title: "UI-design Project",
+      description: "A modern and minimalist Customer Segmentation UI built with ReactJS, featuring a clean card-based layout for a digital banking platform's target audience.",
+      tags: ["React", "TailwindCSS"],
+      link: "https://ui-project-eosin.vercel.app/",
+      github: "https://github.com/reesha75/ui-project",
       image: "https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&q=80&w=1000"
     },      
     {

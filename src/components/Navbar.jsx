@@ -13,6 +13,7 @@ const Navbar = ({ darkMode, setDarkMode }) => {
     { name: 'Contact', path: '/contact' },
   ];
 
+  
   return (
     <nav className="fixed w-full flex justify-center top-6 z-50 px-4">
       {/* Main Container */}
