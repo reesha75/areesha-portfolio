@@ -1,6 +1,5 @@
-import React, { useState, useEffect } from 'react';
-// 👇 YEH CHANGE KARO - BrowserRouter ki jagah HashRouter
-import { HashRouter as Router, Routes, Route } from 'react-router-dom';
+import React, { useState, useEffect } from 'react'; // <--- Yeh line miss hai
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Home from './pages/Home';
 import About from './pages/About';
@@ -20,7 +19,7 @@ function App() {
   }, [darkMode]);
 
   return (
-    <Router>   {/* 👈 Ab ye HashRouter hai */}
+    <Router>
       <div className="min-h-screen bg-white dark:bg-[#1c2d6e] text-black dark:text-white transition-colors duration-500">
         <Navbar darkMode={darkMode} setDarkMode={setDarkMode} />
         

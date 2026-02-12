@@ -50,7 +50,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="text-sm font-bold text-gray-400 uppercase tracking-widest">Location</h4>
-                  <p className="text-lg font-semibold">Wah, Punjab, Pakistan</p>
+                  <p className="text-lg font-semibold">Rawalpindi, Punjab, Pakistan</p>
                 </div>
               </div>
             </div>
